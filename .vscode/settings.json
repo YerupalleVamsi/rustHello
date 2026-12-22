@@ -1,0 +1,9 @@
+{
+    "editor.hover.enabled": "on",
+    "rust-analyzer.linkedProjects": [
+        "helloProject/Cargo.toml",
+        "referencesandownershiP/Cargo.toml",
+        "variables_and_mutability/Cargo.toml",
+        "shadowing/Cargo.toml"
+    ]
+}
