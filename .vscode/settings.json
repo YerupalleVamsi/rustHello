@@ -4,6 +4,7 @@
         "helloProject/Cargo.toml",
         "referencesandownershiP/Cargo.toml",
         "variables_and_mutability/Cargo.toml",
-        "shadowing/Cargo.toml"
+        "shadowing/Cargo.toml",
+        "controlflow/Cargo.toml",
     ]
 }
