@@ -8,5 +8,8 @@
         "controlflow/Cargo.toml",
         "Loops/Cargo.toml",
         "structs/Cargo.toml",
+        "Enum/Cargo.toml",
+        "ErrorHandling/Cargo.toml",
+        "vectors/Cargo.toml",
     ]
 }
