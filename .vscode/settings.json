@@ -6,6 +6,7 @@
         "variables_and_mutability/Cargo.toml",
         "shadowing/Cargo.toml",
         "controlflow/Cargo.toml",
-        "Loops/Cargo.toml"
+        "Loops/Cargo.toml",
+        "structs/Cargo.toml",
     ]
 }
